@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-06T23:44:36+00:00",
+ "checked_at": "2026-12-07T05:08:37+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-frosty-5k-volunteers": {
    "name": "NYRR Frosty 5K - Volunteers",
@@ -107,81 +107,6 @@
      "status": "available",
      "tags": [
       "No +1"
-     ]
-    }
-   }
-  },
-  "https://www.nyrr.org/races-and-events/2026/nyrr-ted-corbitt-15k-volunteers": {
-   "name": "NYRR Ted Corbitt 15K - Volunteers",
-   "roles": {
-    "Bag Check": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Course Marshal North": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Course Marshal South": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Fluid Station North": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Fluid Station South": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Jump Team": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Medals Distribution": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "NYRR Ambassador": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Post-Race Amenities": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Start and Finish": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
      ]
     }
    }
