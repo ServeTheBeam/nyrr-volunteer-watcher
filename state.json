@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T11:37:10+00:00",
+ "checked_at": "2026-12-09T21:57:44+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-frosty-5k-volunteers": {
    "name": "NYRR Frosty 5K - Volunteers",
@@ -114,13 +114,6 @@
       "9+1",
       "9+1 Credit",
       "Scored"
-     ]
-    },
-    "Volunteer Leaders and Leaders in Training (NO +1)": {
-     "nine_one": false,
-     "status": "available",
-     "tags": [
-      "No +1"
      ]
     }
    }
@@ -572,6 +565,358 @@
      "status": "available",
      "tags": [
       "No +1"
+     ]
+    }
+   }
+  },
+  "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-expo-volunteers": {
+   "name": "United Airlines NYC Half Expo - Volunteers",
+   "roles": {
+    "Ambassador": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "T-Shirt Distribution": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    }
+   }
+  },
+  "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers": {
+   "name": "United Airlines NYC Half - Medical Volunteers",
+   "roles": {
+    "Additional Professions": {
+     "nine_one": false,
+     "status": "available",
+     "tags": [
+      "medical",
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "EMT &amp; EMT-P (Paramedic)": {
+     "nine_one": false,
+     "status": "available",
+     "tags": [
+      "medical",
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Licensed Massage Therapist, Physical Therapist, Occupational Therapist": {
+     "nine_one": false,
+     "status": "available",
+     "tags": [
+      "medical",
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Nursing Professional - Registered Nurse, Nurse Practitioner &amp; Licensed Practical Nurse": {
+     "nine_one": false,
+     "status": "available",
+     "tags": [
+      "medical",
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Pharmacists": {
+     "nine_one": false,
+     "status": "available",
+     "tags": [
+      "medical",
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Physician Assistants": {
+     "nine_one": false,
+     "status": "available",
+     "tags": [
+      "medical",
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Physicians - Attending/Fellow": {
+     "nine_one": false,
+     "status": "available",
+     "tags": [
+      "medical",
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Resident Physicians": {
+     "nine_one": false,
+     "status": "available",
+     "tags": [
+      "medical",
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Student - Medical Volunteer": {
+     "nine_one": false,
+     "status": "available",
+     "tags": [
+      "medical",
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    }
+   }
+  },
+  "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-volunteers": {
+   "name": "United Airlines NYC Half - Volunteers",
+   "roles": {
+    "Course - Course Marshal - Central Park": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Course - Course Marshal - Prospect Park": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Course - Fluid Station 1": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Course - Fluid Station 2": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Course - Fluid Station 3": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Course - Fluid Station 6": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Course - Fluid Station 7": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Course - Fluid Station 8": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Post-Finish - Ambassador": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Post-Finish - Bag Claim": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Post-Finish - Green Team": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Post-Finish - Heat Sheet Distribution": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Post-Finish - Jump Team": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Post-Finish - Medals Distribution": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Post-Finish - Recovery Bag Distribution": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Post-Finish - VIP Hospitality": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Post-Finish - Volunteer Support": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Post-Finish - Walk-Off Marshal": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Ambassador East": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Ambassador West": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Bag Check East": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Bag Check West": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Clothing Collection East": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Clothing Collection West": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Corral Marshals East": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Corral Marshals West": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Green Team East": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Green Team West": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Volunteer Support East": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
+     ]
+    },
+    "Start - Volunteer Support West": {
+     "nine_one": false,
+     "status": "sold-out",
+     "tags": [
+      "No +1",
+      "Guaranteed Entry"
      ]
     }
    }
