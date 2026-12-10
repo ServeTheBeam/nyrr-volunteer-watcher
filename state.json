@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-10T03:15:03+00:00",
+ "checked_at": "2026-12-10T10:11:35+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-frosty-5k-volunteers": {
    "name": "NYRR Frosty 5K - Volunteers",
@@ -777,7 +777,7 @@
     },
     "Post-Finish - Jump Team": {
      "nine_one": false,
-     "status": "near-capacity",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
