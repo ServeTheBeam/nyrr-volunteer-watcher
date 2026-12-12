@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12T12:10:24+00:00",
+ "checked_at": "2026-12-12T15:11:33+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-frosty-5k-volunteers": {
    "name": "NYRR Frosty 5K - Volunteers",
@@ -74,7 +74,7 @@
     },
     "Course Marshal North": {
      "nine_one": true,
-     "status": "sold-out",
+     "status": "near-capacity",
      "tags": [
       "9+1"
      ]
@@ -109,7 +109,7 @@
     },
     "Start and Finish": {
      "nine_one": true,
-     "status": "sold-out",
+     "status": "near-capacity",
      "tags": [
       "9+1",
       "9+1 Credit",
