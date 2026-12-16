@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-15T11:17:28+00:00",
+ "checked_at": "2026-12-16T02:10:40+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers": {
    "name": "NYRR Midnight Run - Volunteers",
@@ -532,15 +532,6 @@
   "https://www.nyrr.org/races-and-events/2027/united-airlines-nyc-half-medical-volunteers": {
    "name": "United Airlines NYC Half - Medical Volunteers",
    "roles": {
-    "Additional Professions": {
-     "nine_one": false,
-     "status": "available",
-     "tags": [
-      "medical",
-      "No +1",
-      "Guaranteed Entry"
-     ]
-    },
     "EMT &amp; EMT-P (Paramedic)": {
      "nine_one": false,
      "status": "available",
@@ -570,7 +561,7 @@
     },
     "Pharmacists": {
      "nine_one": false,
-     "status": "available",
+     "status": "near-capacity",
      "tags": [
       "medical",
       "No +1",
