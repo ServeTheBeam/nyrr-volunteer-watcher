@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-17T12:41:55+00:00",
+ "checked_at": "2026-12-17T13:12:09+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers": {
    "name": "NYRR Midnight Run - Volunteers",
@@ -815,7 +815,7 @@
     },
     "Start - Green Team East": {
      "nine_one": false,
-     "status": "near-capacity",
+     "status": "sold-out",
      "tags": [
       "No +1",
       "Guaranteed Entry"
