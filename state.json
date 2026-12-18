@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T11:25:14+00:00",
+ "checked_at": "2026-12-18T16:20:32+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers": {
    "name": "NYRR Midnight Run - Volunteers",
@@ -800,7 +800,7 @@
     },
     "Start - Corral Marshals West": {
      "nine_one": false,
-     "status": "sold-out",
+     "status": "near-capacity",
      "tags": [
       "No +1",
       "Guaranteed Entry"
