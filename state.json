@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-21T23:24:15+00:00",
+ "checked_at": "2026-12-21T23:54:31+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers": {
    "name": "NYRR Midnight Run - Volunteers",
    "roles": {
     "Bag Check": {
      "nine_one": true,
-     "status": "sold-out",
+     "status": "near-capacity",
      "tags": [
       "9+1"
      ]
