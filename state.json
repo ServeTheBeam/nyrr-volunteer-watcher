@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T01:05:00+00:00",
+ "checked_at": "2026-12-28T01:20:09+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers": {
    "name": "NYRR Midnight Run - Volunteers",
@@ -20,7 +20,7 @@
     },
     "Course Marshal South": {
      "nine_one": true,
-     "status": "near-capacity",
+     "status": "sold-out",
      "tags": [
       "9+1"
      ]
