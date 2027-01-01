@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T03:23:56+00:00",
+ "checked_at": "2027-01-01T03:39:04+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers": {
    "name": "NYRR Midnight Run - Volunteers",
@@ -27,7 +27,7 @@
     },
     "Fluid Station North": {
      "nine_one": true,
-     "status": "sold-out",
+     "status": "completed",
      "tags": [
       "9+1"
      ]
