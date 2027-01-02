@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T20:54:45+00:00",
+ "checked_at": "2027-01-02T01:55:40+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers": {
    "name": "NYRR Midnight Run - Volunteers",
@@ -664,7 +664,7 @@
     },
     "Post-Finish - Ambassador": {
      "nine_one": false,
-     "status": "sold-out",
+     "status": "near-capacity",
      "tags": [
       "No +1",
       "Guaranteed Entry"
