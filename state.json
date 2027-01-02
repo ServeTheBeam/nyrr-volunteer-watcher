@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-02T18:05:03+00:00",
+ "checked_at": "2027-01-02T18:20:10+00:00",
  "events": {
   "https://www.nyrr.org/races-and-events/2026/open-run-volunteers": {
    "name": "Open Run - Volunteers",
@@ -173,7 +173,7 @@
     },
     "Fluid Station South": {
      "nine_one": true,
-     "status": "near-capacity",
+     "status": "sold-out",
      "tags": [
       "9+1"
      ]
