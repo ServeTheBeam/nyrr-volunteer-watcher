@@ -1,62 +1,6 @@
 {
- "checked_at": "2027-01-02T04:26:35+00:00",
+ "checked_at": "2027-01-02T05:03:27+00:00",
  "events": {
-  "https://www.nyrr.org/races-and-events/2026/nyrr-midnight-run-volunteers": {
-   "name": "NYRR Midnight Run - Volunteers",
-   "roles": {
-    "Bag Check": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Course Marshal North": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Course Marshal South": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Fluid Station North": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "NYRR Ambassador": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Post-Race Amenities": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1"
-     ]
-    },
-    "Start and Finish": {
-     "nine_one": true,
-     "status": "completed",
-     "tags": [
-      "9+1",
-      "9+1 Credit",
-      "Scored"
-     ]
-    }
-   }
-  },
   "https://www.nyrr.org/races-and-events/2026/open-run-volunteers": {
    "name": "Open Run - Volunteers",
    "roles": {
